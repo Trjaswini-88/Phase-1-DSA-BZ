@@ -1,0 +1,298 @@
+1. Variables
+A variable is a named memory location used to store data.
+
+Syntax
+dataType variableName = value;
+
+Example:-
+int age = 20;
+double salary = 45000.50;
+char grade = 'A';
+String name = "Tejaswini";
+boolean passed = true;
+2. Data Types
+Data Type	Description	Example
+int	Integer	10
+double	Decimal number	10.5
+float	Decimal number	10.5f
+char	Single character	'A'
+String	Text	"Hello"
+boolean	True/False	true
+
+Example:-
+int a = 10;
+double b = 20.5;
+char c = 'P';
+String name = "Java";
+boolean flag = true;
+
+3. Input and Output
+Output:-
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+Output:-
+Hello World
+
+Input:-
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        System.out.println(a);
+        sc.close();
+    }
+}
+
+Input:-
+5
+
+Output:-
+5
+
+Multiple Inputs:-
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        System.out.println(a + " " + b);
+        sc.close();
+    }
+}
+
+Input:-
+10 20
+
+Output:-
+10 20
+
+4. Time Complexity (TC)
+Time Complexity tells how the running time grows as input size (n) increases.
+Complexity	Name
+O(1)	Constant
+O(log n)	Logarithmic
+O(n)	Linear
+O(n log n)	Linearithmic
+O(n²)	Quadratic
+O(n³)	Cubic
+O(2ⁿ)	Exponential
+Example 1
+for(int i = 0; i < n; i++) {
+    System.out.println(i);
+}
+
+Time Complexity: O(n)
+
+Example 2:-
+for(int i = 0; i < n; i++) {
+    for(int j = 0; j < n; j++) {
+        System.out.println(i + " " + j);
+    }
+}
+
+Time Complexity: O(n²)
+
+5. Space Complexity (SC)
+Space Complexity is the extra memory used by a program.
+
+Example 1
+int a;
+Space Complexity: O(1)
+
+Example 2
+int[] arr = new int[n];
+Space Complexity: O(n)
+
+6. Pattern Printing
+Pattern 1
+*
+**
+***
+****
+*****
+
+public class Main {
+    public static void main(String[] args) {
+        for(int i = 1; i <= 5; i++) {
+            for(int j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 2
+*****
+****
+***
+**
+*
+for(int i = 5; i >= 1; i--) {
+    for(int j = 1; j <= i; j++) {
+        System.out.print("*");
+    }
+    System.out.println();
+}
+
+Pattern 3
+1
+12
+123
+1234
+12345
+for(int i = 1; i <= 5; i++) {
+    for(int j = 1; j <= i; j++) {
+        System.out.print(j);
+    }
+    System.out.println();
+}
+
+Pattern 4
+11111
+22222
+33333
+44444
+55555
+for(int i = 1; i <= 5; i++) {
+    for(int j = 1; j <= 5; j++) {
+        System.out.print(i);
+    }
+    System.out.println();
+}
+
+Pattern 5
+*****
+*****
+*****
+*****
+*****
+for(int i = 1; i <= 5; i++) {
+    for(int j = 1; j <= 5; j++) {
+        System.out.print("*");
+    }
+    System.out.println();
+}
+
+7. Simple Input/Output Problems
+Problem 1: Add Two Numbers
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        System.out.println(a + b);
+        sc.close();
+    }
+}
+
+Input:-
+5 10
+
+Output:-
+15
+
+Problem 2: Area of a Rectangle
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int length = sc.nextInt();
+        int breadth = sc.nextInt();
+        System.out.println(length * breadth);
+        sc.close();
+    }
+}
+
+Problem 3: Swap Two Numbers
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int temp = a;
+        a = b;
+        b = temp;
+        System.out.println(a + " " + b);
+        sc.close();
+    }
+}
+
+Problem 4: Even or Odd
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        if(n % 2 == 0)
+            System.out.println("Even");
+        else
+            System.out.println("Odd");
+
+        sc.close();
+    }
+}
+
+Problem 5: Largest of Two Numbers
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        if(a > b)
+            System.out.println(a);
+        else
+            System.out.println(b);
+        sc.close();
+    }
+}
+
+Problem 6: Square of a Number
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println(n * n);
+        sc.close();
+    }
+}
+
+Problem 7: Celsius to Fahrenheit
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double celsius = sc.nextDouble();
+        double fahrenheit = (celsius * 9 / 5) + 32;
+        System.out.println(fahrenheit);
+        sc.close();
+    }
+}
+
+Problem 8: ASCII Value of a Character
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char ch = sc.next().charAt(0);
+        System.out.println((int) ch);
+        sc.close();
+    }
+}
+
+Input:-
+A
+
+Output:-
+65
+
